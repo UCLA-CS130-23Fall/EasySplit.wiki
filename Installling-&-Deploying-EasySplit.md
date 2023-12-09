@@ -26,6 +26,5 @@ npm start
 ```
 
 Open [http://localhost:8000/](http://localhost:8000/) to start the application.
-\n
-\n
+
 Now that EasySplit is installed and deployed, click [here](https://github.com/UCLA-CS130-23Fall/EasySplit/wiki/How-to-Use-%E2%80%90-Overview) to learn how to start using it!
