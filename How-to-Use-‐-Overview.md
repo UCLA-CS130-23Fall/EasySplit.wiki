@@ -1,7 +1,7 @@
 EasySplit consists of five pages: [Login](https://github.com/UCLA-CS130-23Fall/EasySplit/wiki/How-to-Use-%E2%80%90-Login), [Dashboard](https://github.com/UCLA-CS130-23Fall/EasySplit/wiki/How-to-Use-%E2%80%90-Dashboard), [Finance](https://github.com/UCLA-CS130-23Fall/EasySplit/wiki/How-to-Use-%E2%80%90-Finance), [Group](https://github.com/UCLA-CS130-23Fall/EasySplit/wiki/How-to-Use-%E2%80%90-Group), and [Settings](https://github.com/UCLA-CS130-23Fall/EasySplit/wiki/How-to-Use-%E2%80%90-Settings). Here is a general overview of the functionality each page provides:
 
 
-##### Login
+#### Login
 * The [Login](https://github.com/UCLA-CS130-23Fall/EasySplit/wiki/How-to-Use-%E2%80%90-Login) page enables new users to register a new account and allows returning users to login to their account.
 
 #### Dashboard
