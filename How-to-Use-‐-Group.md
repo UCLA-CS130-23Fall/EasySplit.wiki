@@ -1,21 +1,25 @@
-The Dashboard page has two main sections: Finance Overview and My Bills. displays an overview of the user’s financial information, such as balance and total expenses. It also displays a list of the user’s bills and allows users to add/manage their bills.
+The Group page has two main sections: Group and Group details. Group displays a list of the user's groups and allows the user to view more details on or delete any group. A group details page exists for each group. This page displays useful info on the group, such as its name, description, members, and bills.
 
-![Finance Overview](https://i.imgur.com/v6BmNDy.png)
+#### Group
 
-#### Finance Overview
+![Group](https://i.imgur.com/BpLRDhP.png)
 
-The top half of the Dashboard page displays the user's Finance Overview. This overview displays general information on the user's finances; specifically: number of groups joined, owned bills, consumption trend, monthly balance (in USD), and total expense (in USD).
+The group page displays a list of the user's groups and their descriptions. Each group also has two buttons associated with it. The button with an eyeball brings the user to that group's group details page when pressed. The button with the trash can allows the user to delete the group when pressed.
 
-#### My Bills
+![Create a new group]
 
-![My Bills](https://i.imgur.com/jSpt1J4.png)
+When the user clicks the "Create a new group" button, it will open up a form where the user can enter the group's info; specifically the group's name, description, and members. When the completed form is submitted, the bill will be created.
 
-This page lists every bill assigned to the user. It displays each bill's name, price, currency, completion status, and description.
+#### Group Details
 
-![Create a new bill](https://i.imgur.com/VfcYUnY.png)
+![Group Details](https://i.imgur.com/wgXAbOq.png)
 
-In order to create a new bill, the user must click the "Add new bill" button. This will open up a form where the user can enter the bill's info; specifically the bill's name, price, currency, owner, payers, group, category, and description. When the completed form is submitted, the bill will be created.
+The group details page has three sections: group details, group members, and group bills.
 
-![Settle up](https://i.imgur.com/D08cINZ.png)
+The group details section displays general information on the group; specifically, the group's name, description, owner, number of active members, and number of bills.
 
-In order to settle up a bill and change its status to "Completed", the user must click the "Settle up" button. Then, the user must choose which bill to settle up and what to change its status to. When the completed form is submitted, the bill's status will be updated.
+The group members section displays a list of the members in the group and their emails. There is also a button with a trash can next to each member which allows the user to remove that member from the group when pressed.
+
+![Group bills](https://i.imgur.com/UGQ7TsV.png)
+
+The group bills section displays a info on each of the group's bills. Specifically, it shows each bill's name, price, currency, completion status, and description.
