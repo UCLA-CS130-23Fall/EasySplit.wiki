@@ -1,6 +1,6 @@
 Installing and deploying EasySplit is very quick and easy; it will only take 4 steps! These steps are as follows: [put directions here]
 
-# 1. Create the BaaS API environment
+## 1. Create the BaaS API environment
 
 Create an `.env` file under the root directory and add the following line:
 
