@@ -1,1 +1,1 @@
-login
+The Login page enables new users to register a new account and allows returning users to login to their account.
