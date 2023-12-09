@@ -1,0 +1,1 @@
+Installing and deploying EasySplit is very quick and easy; it will only take 4 steps! These steps are as follows: [put directions here]
