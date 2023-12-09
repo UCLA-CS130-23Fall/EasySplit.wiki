@@ -16,4 +16,4 @@ EasySplit consists of five pages: [Login](https://github.com/UCLA-CS130-23Fall/E
 #### Settings
 * Lastly, the [Settings](https://github.com/UCLA-CS130-23Fall/EasySplit/wiki/How-to-Use-%E2%80%90-Settings) page allows users to view and update their account info, such as username and email.
 
-To learn more about each page and its functionality, navigate to its page in the wiki! If you haven't installed and deployed EasySplit yet, click [here](https://github.com/UCLA-CS130-23Fall/EasySplit/wiki/Installling-&-Deploying-EasySplit) to learn how!
+To learn more about each page and its functionality, navigate to its page in the wiki. If you haven't installed and deployed EasySplit yet, click [here](https://github.com/UCLA-CS130-23Fall/EasySplit/wiki/Installling-&-Deploying-EasySplit) to learn how!
