@@ -1,4 +1,4 @@
-Installing and deploying EasySplit is very quick and easy; it will only take 4 steps! These steps are as follows:
+Installing and deploying EasySplit is very quick and easy; it will only take 3 steps! These steps are as follows:
 
 ## 1. Create the BaaS API environment
 
@@ -13,7 +13,7 @@ VITE_BMOB_API_KEY = Abc123456@
 
 Install `node.js` and make sure you have the `npm` command. Run the following command:
 
-```
+```bash
 npm install
 ```
 
