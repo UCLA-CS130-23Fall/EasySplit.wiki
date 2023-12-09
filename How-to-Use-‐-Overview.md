@@ -11,7 +11,7 @@ EasySplit consists of five pages: [Login](https://github.com/UCLA-CS130-23Fall/E
 * The [Finance](https://github.com/UCLA-CS130-23Fall/EasySplit/wiki/How-to-Use-%E2%80%90-Finance) page displays a bar graph for each category’s expenses, separated by month. It also displays a pie chart of expenses for each month, separated by category.
 
 #### Group
-* The [Group](https://github.com/UCLA-CS130-23Fall/EasySplit/wiki/How-to-Use-%E2%80%90-Group) page allows users to easily view which groups they are in. It also allows users to quickly create a group by filling out a short form. Each group has its own Group Details page which allows the user to view more details on a group, such as its members and bills. The Group Details page also allows users to add/remove users from a group.
+* The [Group](https://github.com/UCLA-CS130-23Fall/EasySplit/wiki/How-to-Use-%E2%80%90-Group) page allows users to easily view which groups they are in. It also allows users to quickly create a group by filling out a short form. Each group has its own Group Details page which allows the user to view more details on a group, such as its members and bills. The Group Details page also allows users to remove users from a group.
 
 #### Settings
 * Lastly, the [Settings](https://github.com/UCLA-CS130-23Fall/EasySplit/wiki/How-to-Use-%E2%80%90-Settings) page allows users to view and update their account info, such as username and email.
