@@ -1,1 +1,13 @@
-The Login page enables new users to register a new account and allows returning users to login to their account.
+The Login page has two main functionalities.
+
+#### Login
+
+![](https://imgur.com/ZXzxglm)
+
+Returning users must enter their username and password in order to login to their account.
+
+#### Register
+
+![](https://imgur.com/ZXzxglm)
+
+First-time users must fill out the "Sign Up" form in order to create an account. They will need to enter a username, password, email, and phone number.
