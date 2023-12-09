@@ -2,7 +2,7 @@ The Login page has two main functionalities.
 
 #### Login
 
-![](https://imgur.com/ZXzxglm)
+![test](https://imgur.com/ZXzxglm)
 
 Returning users must enter their username and password in order to login to their account.
 
