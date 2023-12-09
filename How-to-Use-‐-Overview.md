@@ -1,5 +1,7 @@
 EasySplit consists of five pages: [Login](https://github.com/UCLA-CS130-23Fall/EasySplit/wiki/How-to-Use-%E2%80%90-Login), [Dashboard](https://github.com/UCLA-CS130-23Fall/EasySplit/wiki/How-to-Use-%E2%80%90-Dashboard), [Finance](https://github.com/UCLA-CS130-23Fall/EasySplit/wiki/How-to-Use-%E2%80%90-Finance), [Group](https://github.com/UCLA-CS130-23Fall/EasySplit/wiki/How-to-Use-%E2%80%90-Group), and [Settings](https://github.com/UCLA-CS130-23Fall/EasySplit/wiki/How-to-Use-%E2%80%90-Settings). Here is a general overview of the functionality each page provides:
 
+
+#### Login
 * The [Login](https://github.com/UCLA-CS130-23Fall/EasySplit/wiki/How-to-Use-%E2%80%90-Login) page enables new users to register a new account and allows returning users to login to their account.
 * The [Dashboard](https://github.com/UCLA-CS130-23Fall/EasySplit/wiki/How-to-Use-%E2%80%90-Dashboard) page displays an overview of the user’s financial information, such as balance and total expenses. It also displays a list of the user’s bills.
 * The [Finance](https://github.com/UCLA-CS130-23Fall/EasySplit/wiki/How-to-Use-%E2%80%90-Finance) page displays a bar graph for each category’s expenses, separated by month. It also displays a pie chart of expenses for each month, separated by category.
